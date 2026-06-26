@@ -1,0 +1,23 @@
+h2{
+    color: blueviolet;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ body{
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .form-container{
+            width: 350px;
+            background-color:bisque;
+            padding: 25px;
+        }
+        .form-group{
+            margin-bottom: 15px;
+
+        }
+        .formss{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
